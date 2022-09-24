@@ -1,0 +1,1 @@
+Searching for a file in Linux can be both commands `find` and commands, `locate` but both commands have many subtleties to choose from.
