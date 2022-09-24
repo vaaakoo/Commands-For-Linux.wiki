@@ -1,6 +1,3 @@
-Welcome to the Commands-For-Linux wiki!
-
-***
 
 Basic commands used to check files in the Linux operating system. And users will need to use it regularly, including `pwd`, `cd` and `ls`
 
